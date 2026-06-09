@@ -1,0 +1,5 @@
+Tool,Task1_Summarise,Task2_Code,Task3_Reason,My_Verdict
+ChatGPT,4,4,4,"All-rounder. Best default choice for general tasks."
+Claude,5,4,5,"Best for thorough writing and careful reasoning."
+Gemini,4,3,3,"Good for quick factual queries."
+Perplexity,4,3,2,"Best when cited sources are needed."
